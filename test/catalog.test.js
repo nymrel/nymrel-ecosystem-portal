@@ -85,14 +85,14 @@ describe('evidence-bounded ecosystem catalog', () => {
     assert.match(output, /llms.txt verified: 32 repositories/);
   });
 
-  it('points the Agent router build path at the published v0.5.0 guide without upgrading historical catalog evidence', () => {
+  it('points the Agent router build path at the published v0.5.0 guide and keeps registry evidence separate', () => {
     const path = buildPaths(ECOSYSTEM_REPOSITORIES).find((entry) => entry.repository.id === 'nymrel-agent');
     assert.ok(path);
     assert.match(path.availability, /GitHub release v0\.5\.0/u);
     assert.equal(path.guideUrl, 'https://github.com/nymrel/nymrel-agent/blob/v0.5.0/docs/ROUTER_LIBRARY.md');
     assert.match(path.boundary, /Verify the tarball against its manifest/u);
     assert.match(path.boundary, /npm registry and hosted deployment are separate/u);
-    assert.equal(path.repository.release.tag, 'v0.4.0');
+    assert.equal(path.repository.release.tag, 'v0.5.0');
     assert.equal(path.repository.registryStatus, 'not_assessed');
   });
 
@@ -168,7 +168,7 @@ describe('evidence-bounded ecosystem catalog', () => {
     );
 
     assert.deepEqual(released.map((repository) => [repository.id, repository.release.tag]), [
-      ['nymrel-agent', 'v0.4.0'],
+      ['nymrel-agent', 'v0.5.0'],
       ['nymrel-swarm-studio', 'v1.0.0'],
       ['source-read', 'v0.2.0'],
     ]);

@@ -13,7 +13,7 @@
 
 ## Catalog snapshot
 - Public repositories: 32
-- Source inventory checked: 2026-11-05 UTC
+- Source inventory checked: 2026-12-08 UTC
 - Latest GitHub releases observed: 3
 
 ## Build on Nymrel
@@ -65,7 +65,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Zero-dependency agent liveness sentinel, heartbeat monitor, and dead-man's switch watchdog mesh for AI coding fleets
 - Primary language: TypeScript
 - Default branch: main
-- Last source update observed: 2026-11-03T17:06:24Z
+- Last source update observed: 2026-12-08T17:04:12Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/agent-beacon.git
 - Registry: not assessed
@@ -77,7 +77,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Same model. Your harness. Re-run every match yourself. A contest between harnesses with one-command replay verification. No dependencies, MIT.
 - Primary language: Python
 - Default branch: main
-- Last source update observed: 2026-11-02T08:31:44Z
+- Last source update observed: 2026-12-08T20:53:03Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/builderwars.git
 - Registry: not assessed
@@ -89,7 +89,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Zero-cloud local GPU orchestrator, dynamic 85% model router, and MCP server for AI coding agents with token dollar savings ledger
 - Primary language: TypeScript
 - Default branch: main
-- Last source update observed: 2026-11-03T08:54:50Z
+- Last source update observed: 2026-12-08T22:26:06Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/local-agent-forge.git
 - Registry: not assessed
@@ -101,8 +101,8 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Explainable multi-model routing with deterministic receipts and no prompt custody.
 - Primary language: TypeScript
 - Default branch: main
-- Last source update observed: 2026-10-14T05:16:05Z
-- Latest GitHub release: v0.4.0 published 2026-08-28T22:57:34Z
+- Last source update observed: 2026-12-07T22:16:32Z
+- Latest GitHub release: v0.5.0 published 2026-11-30T18:24:59Z
 - Source checkout: git clone https://github.com/nymrel/nymrel-agent.git
 - Registry: not assessed
 - License: not assessed by this catalog; inspect the repository
@@ -113,7 +113,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Zero-telemetry, high-throughput web crawler and clean markdown extractor built specifically for AI agents and LLMs
 - Primary language: TypeScript
 - Default branch: main
-- Last source update observed: 2026-11-01T22:19:33Z
+- Last source update observed: 2026-12-06T03:04:56Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/nymrel-crawler-mesh.git
 - Registry: not assessed
@@ -125,7 +125,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): No GitHub repository description was present when this snapshot was captured.
 - Primary language: JavaScript
 - Default branch: main
-- Last source update observed: 2026-11-02T23:48:35Z
+- Last source update observed: 2026-12-07T23:44:59Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/nymrel-mcp-hub.git
 - Registry: not assessed
@@ -137,7 +137,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Nymrel universal plugin for ChatGPT, Codex, Claude, and MCP hosts
 - Primary language: HTML
 - Default branch: main
-- Last source update observed: 2026-11-02T22:28:04Z
+- Last source update observed: 2026-12-07T22:24:55Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/nymrel-plugin.git
 - Registry: not assessed
@@ -149,7 +149,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Universal Multi-Agent Swarm Protocol, Two-Seat Command Studio Contract, and File-Based Bus Engine for AI coding teams
 - Primary language: Python
 - Default branch: main
-- Last source update observed: 2026-11-02T17:36:59Z
+- Last source update observed: 2026-12-07T17:07:19Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/nymrel-swarm-protocol.git
 - Registry: not assessed
@@ -161,7 +161,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Visual Command Center and Action Surety Deck for Multi-Agent Coding Swarms (Google A2UI v0.8, Warm Paper UI, Merkle SHA-256 Logs)
 - Primary language: TypeScript
 - Default branch: main
-- Last source update observed: 2026-11-02T17:36:49Z
+- Last source update observed: 2026-12-07T17:08:04Z
 - Latest GitHub release: v1.0.0 published 2026-10-11T21:20:19Z
 - Source checkout: git clone https://github.com/nymrel/nymrel-swarm-studio.git
 - Registry: not assessed
@@ -173,7 +173,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): An agent hits a step that needs a human. Presence pauses it, buzzes a phone, and resumes once the person has acted. Carries context and attention, never an answer. Zero deps, MIT.
 - Primary language: JavaScript
 - Default branch: main
-- Last source update observed: 2026-11-02T17:38:53Z
+- Last source update observed: 2026-12-07T17:35:02Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/presence.git
 - Registry: not assessed
@@ -187,7 +187,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Zero-dependency CLI and audit engine for AI Agent Commerce Readiness, UCP, Schema.org JSON-LD, and llms.txt
 - Primary language: TypeScript
 - Default branch: main
-- Last source update observed: 2026-11-02T20:49:16Z
+- Last source update observed: 2026-12-07T20:46:41Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/agentic-ucp-scanner.git
 - Registry: not assessed
@@ -199,7 +199,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Zero-dependency embeddable visual quote calculator, dynamic range estimator, and lead capture widget with Warm Paper aesthetics
 - Primary language: TypeScript
 - Default branch: main
-- Last source update observed: 2026-11-01T13:10:21Z
+- Last source update observed: 2026-12-06T13:03:04Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/headless-quote-layer.git
 - Registry: not assessed
@@ -211,7 +211,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Nymrel MarketProof — source-bound CoinMarketCap evidence receipts for AI agents
 - Primary language: Python
 - Default branch: main
-- Last source update observed: 2026-09-20T11:43:11Z
+- Last source update observed: 2026-11-20T10:48:32Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/nymrel-marketproof.git
 - Registry: not assessed
@@ -223,7 +223,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Universal Commerce Protocol (UCP) and AI Agent Micropayments Middleware for Next.js, Express, Fastify, and FastAPI
 - Primary language: Python
 - Default branch: main
-- Last source update observed: 2026-11-02T22:49:09Z
+- Last source update observed: 2026-12-07T22:44:53Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/open-ucp.git
 - Registry: not assessed
@@ -237,7 +237,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Deny-by-default execution safety envelope and cryptographic SHA-256 Merkle ledger for AI coding swarms
 - Primary language: Python
 - Default branch: main
-- Last source update observed: 2026-11-03T13:08:54Z
+- Last source update observed: 2026-12-08T13:05:26Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/agent-action-surety.git
 - Registry: not assessed
@@ -249,7 +249,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Provider-neutral admission decisions and tamper-evident action receipts for AI agents.
 - Primary language: Python
 - Default branch: main
-- Last source update observed: 2026-11-03T09:16:02Z
+- Last source update observed: 2026-12-08T09:14:26Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/agent-proofchain.git
 - Registry: not assessed
@@ -261,7 +261,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Zero-Trust Agent Execution Sandbox with Copy-on-Write Snapshots, 1-Click Rollbacks, and Secret Exfiltration Proxy
 - Primary language: TypeScript
 - Default branch: main
-- Last source update observed: 2026-11-01T22:36:42Z
+- Last source update observed: 2026-12-06T16:52:14Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/agent-sandstorm.git
 - Registry: not assessed
@@ -273,7 +273,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Zero-dependency cryptographic attestation and proof-of-execution protocol with RFC 6962 Merkle trees and SVG badges
 - Primary language: TypeScript
 - Default branch: main
-- Last source update observed: 2026-11-04T21:50:27Z
+- Last source update observed: 2026-12-03T00:45:16Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/nymrel-proof-ledger.git
 - Registry: not assessed
@@ -285,7 +285,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): A portable policy-decision profile for AI agents changing software.
 - Primary language: Python
 - Default branch: main
-- Last source update observed: 2026-11-02T21:28:17Z
+- Last source update observed: 2026-12-07T21:24:32Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/PermitMesh.git
 - Registry: not assessed
@@ -299,7 +299,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Google A2UI v0.8 declarative JSON component library rendered with Nymrel Warm Paper aesthetics
 - Primary language: TypeScript
 - Default branch: main
-- Last source update observed: 2026-11-02T23:40:12Z
+- Last source update observed: 2026-12-07T23:34:59Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/a2ui-warm-paper.git
 - Registry: not assessed
@@ -311,7 +311,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Grade how findable your site is to ChatGPT, Claude, and Perplexity, with the fixes ranked by impact. Runs in the browser.
 - Primary language: JavaScript
 - Default branch: main
-- Last source update observed: 2026-11-02T17:38:50Z
+- Last source update observed: 2026-12-07T17:35:06Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/ai-visibility-scorecard.git
 - Registry: not assessed
@@ -323,7 +323,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Check whether ChatGPT recommends your business. Run three buyer-intent prompts, paste the answers, get a scored verdict.
 - Primary language: JavaScript
 - Default branch: main
-- Last source update observed: 2026-11-02T17:39:04Z
+- Last source update observed: 2026-12-07T17:35:08Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/chatgpt-recommends.git
 - Registry: not assessed
@@ -335,7 +335,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Generate schema.org JSON-LD for LocalBusiness, Product, FAQ and more, or check markup you already have. Runs in the browser.
 - Primary language: JavaScript
 - Default branch: main
-- Last source update observed: 2026-11-02T17:38:09Z
+- Last source update observed: 2026-12-07T17:35:08Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/json-ld-generator.git
 - Registry: not assessed
@@ -347,7 +347,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Build a publish-ready llms.txt — a short map of your site that AI assistants can read in one pass. Runs in the browser.
 - Primary language: JavaScript
 - Default branch: main
-- Last source update observed: 2026-11-02T17:38:17Z
+- Last source update observed: 2026-12-07T17:35:05Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/llms-txt-generator.git
 - Registry: not assessed
@@ -359,7 +359,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Dual-Audience Machine Trust and AI Search Engine for Schema.org JSON-LD, llms.txt, and zero DOM drift validation
 - Primary language: TypeScript
 - Default branch: main
-- Last source update observed: 2026-11-04T17:17:32Z
+- Last source update observed: 2026-12-03T00:45:45Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/nymrel-machine-trust.git
 - Registry: not assessed
@@ -371,7 +371,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Viral AI Readiness & Machine Trust Web Application (React 18 + Vite + TypeScript) in Nymrel Warm Paper design
 - Primary language: TypeScript
 - Default branch: main
-- Last source update observed: 2026-11-02T18:08:43Z
+- Last source update observed: 2026-12-07T18:35:15Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/nymrel-trust-scorecard.git
 - Registry: not assessed
@@ -398,7 +398,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Find the CLI flags your program accepts and never reads. One file, no dependencies, MIT.
 - Primary language: Python
 - Default branch: main
-- Last source update observed: 2026-11-02T23:17:11Z
+- Last source update observed: 2026-11-12T15:30:23Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/noop-flags.git
 - Registry: not assessed
@@ -410,7 +410,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): The official open-source showcase, documentation portal, and interactive hub for the Nymrel autonomous agent suite
 - Primary language: TypeScript
 - Default branch: main
-- Last source update observed: 2026-11-02T18:08:16Z
+- Last source update observed: 2026-12-08T22:25:36Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/nymrel-ecosystem-portal.git
 - Registry: not assessed
@@ -422,7 +422,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): QR codes with UTM tracking built into the link, so you know which flyer brought them in. Runs in the browser.
 - Primary language: JavaScript
 - Default branch: main
-- Last source update observed: 2026-11-02T17:38:37Z
+- Last source update observed: 2026-12-07T17:34:58Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/qr-utm-generator.git
 - Registry: not assessed
@@ -434,7 +434,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Explicit source-read outcomes without confusing unknown with success.
 - Primary language: Python
 - Default branch: main
-- Last source update observed: 2026-10-29T05:59:54Z
+- Last source update observed: 2026-11-08T23:25:16Z
 - Latest GitHub release: v0.2.0 published 2026-10-29T06:00:21Z
 - Source checkout: git clone https://github.com/nymrel/source-read.git
 - Registry: not assessed
@@ -446,7 +446,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - GitHub description (owner-supplied): Paste an Anthropic or OpenAI usage export and get a spend dashboard by day and model. Nothing leaves your device.
 - Primary language: JavaScript
 - Default branch: main
-- Last source update observed: 2026-11-02T17:38:59Z
+- Last source update observed: 2026-12-07T17:35:05Z
 - Latest GitHub release: No latest GitHub release returned in the captured snapshot
 - Source checkout: git clone https://github.com/nymrel/token-spend-dashboard.git
 - Registry: not assessed
