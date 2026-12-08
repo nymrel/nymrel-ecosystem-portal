@@ -27,19 +27,24 @@ with separate, explicit source-candidate paths for later integrations.
 
 For a routing decision, signed task claim or scoped CLI scan, try
 [Review the next automation handoff](docs/AUTOMATION_HANDOFFS.md). It offers three
-independent local walkthroughs pinned to merged, unreleased source, with
+independent local walkthroughs pinned to source as reviewed on November 9, with
 selected/blocked, authenticated-failure and incomplete-scan examples.
 
 The developer entry offers four independent integration paths: Source Read for
-known-empty versus unavailable source outcomes; the Nymrel Agent router source
+known-empty versus unavailable source outcomes; the Nymrel Agent router
 entry for caller-owned model selection; PermitMesh for software-action policy
 decisions; and Proof Ledger for artifact receipts and offline verification.
 Each path links directly to its repository's setup guide and issue tracker.
 
-The router entry is an unreleased source candidate and is absent from existing
-v0.4.1 downloads. The other paths also retain their owning repository's source
-installation and release boundaries. No registry installation is inferred from
-a package name. `src/data/build-paths.ts` reuses canonical catalog identities and
+The router entry is included in the [Nymrel Agent v0.5.0 GitHub release](https://github.com/nymrel/nymrel-agent/releases/tag/v0.5.0),
+published November 30, 2026. Its versioned package, source archive and manifest
+are available as GitHub assets. Follow the tagged router guide and verify the
+download against the manifest before installing; the older 0.4.x downloads
+do not include this entry. npm registry publication and hosted deployment
+remain separate, unverified states here. The November 5 catalog remains a
+historical snapshot, while curated build paths record newer verified releases.
+The other paths retain their owning repository's source installation and
+release boundaries. No registry installation is inferred from a package name. `src/data/build-paths.ts` reuses canonical catalog identities and
 feeds both the visible entry and generated machine catalog. Recheck its curated
 availability notes when a component release changes.
 
