@@ -53,6 +53,10 @@ export const DualAudienceFooter = () => (
             <FileText size={15} aria-hidden="true" />
             Machine-readable catalog
           </a>
+          <a href="/ecosystem-manifest.json">
+            <FileText size={15} aria-hidden="true" />
+            Structured catalog (JSON)
+          </a>
           <a href="https://github.com/nymrel" target="_blank" rel="noreferrer">
             <GitBranch size={15} aria-hidden="true" />
             GitHub organization
