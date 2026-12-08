@@ -1,5 +1,5 @@
 /**
- * Regenerate root and public llms.txt from the evidence-bounded source catalog.
+ * Regenerate text and JSON discovery files from the evidence-bounded source catalog.
  * Requires the repository-pinned Node and npm toolchain.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -94,6 +94,7 @@ lines.push(
   '',
   '## Portal surfaces',
   '- Human catalog: https://nymrel.com/ecosystem',
+  '- Versioned JSON catalog source: https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/public/ecosystem-manifest.json',
   '- GitHub organization: https://github.com/nymrel',
   '',
 );
@@ -112,6 +113,64 @@ if (process.argv.includes('--check')) {
 console.log(
   'llms.txt ' + (process.argv.includes('--check') ? 'verified' : 'regenerated') + ': ' + index + ' repositories across ' + categories.length + ' categories.',
 );
+
+// Versioned, data-only discovery contract; never infer capabilities or permission.
+const manifest = {
+  schema: 'nymrel.ecosystem.catalog/v1',
+  sourceCheckedAt: ECOSYSTEM_METRICS.sourceCheckedAt,
+  sourceInventory: 'https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/docs/catalog-snapshot.json',
+  contract: 'https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/docs/ECOSYSTEM_MANIFEST.md',
+  counts: {
+    repositories: ECOSYSTEM_METRICS.totalRepos,
+    latestGitHubReleases: ECOSYSTEM_METRICS.observedGitHubReleases,
+  },
+  boundary: "Public source catalog, not a live probe, registry index, security attestation, or adoption claim. Follow each owning repository's exact installation instructions.",
+  repositories: ECOSYSTEM_REPOSITORIES.map((repository) => ({
+    id: repository.id,
+    name: repository.name,
+    repository: repository.githubUrl,
+    category: repository.category,
+    description: repository.sourceDescription,
+    descriptionAttribution: 'repository_owner_supplied',
+    language: repository.primaryLanguage,
+    defaultBranch: repository.defaultBranch,
+    lastSourceUpdate: repository.lastSourceUpdate,
+    ...(repository.forkOf ? { forkOf: repository.forkOf } : {}),
+    latestGitHubRelease: repository.release,
+    assessment: {
+      registry: repository.registryStatus,
+      license: repository.licenseStatus,
+      validation: repository.validationStatus,
+      adoption: repository.adoptionStatus,
+      revenue: repository.revenueStatus,
+    },
+  })),
+  buildPaths: buildPaths(ECOSYSTEM_REPOSITORIES).map((entry) => ({
+    repositoryId: entry.repositoryId,
+    title: entry.title,
+    useWhen: entry.useWhen,
+    contract: entry.contract,
+    availability: entry.availability,
+    guideUrl: entry.guideUrl,
+    boundary: entry.boundary,
+  })),
+  examples: [{
+    id: 'verified-local-workflow',
+    kind: 'pinned_source_example',
+    sourceUrl: 'https://github.com/nymrel/nymrel-ecosystem-portal/tree/49734873e1744701c1dfe4179fb099a02e141006/examples/verified-workflow',
+    componentIds: ['source-read', 'agent-proofchain', 'permitmesh'],
+    boundary: 'Synthetic callback; unsigned local ledger; no provider calls, production enforcement or operating-system containment.',
+  }],
+};
+const manifestOutput = join(rootDirectory, 'public', 'ecosystem-manifest.json');
+const manifestContent = JSON.stringify(manifest, null, 2) + '\n';
+if (process.argv.includes('--check')) {
+  if (readFileSync(manifestOutput, 'utf8') !== manifestContent) {
+    throw new Error('Ecosystem JSON manifest is stale; run npm run sync-llms.');
+  }
+} else {
+  writeFileSync(manifestOutput, manifestContent);
+}
 
 // Keep source-visible search metadata and the inline JSON-LD CSP hash in sync.
 // Use exact scoped patterns and fail on missing/ambiguous fields.

@@ -1,0 +1,743 @@
+{
+  "schema": "nymrel.ecosystem.catalog/v1",
+  "sourceCheckedAt": "2026-12-08 UTC",
+  "sourceInventory": "https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/docs/catalog-snapshot.json",
+  "contract": "https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/docs/ECOSYSTEM_MANIFEST.md",
+  "counts": {
+    "repositories": 32,
+    "latestGitHubReleases": 3
+  },
+  "boundary": "Public source catalog, not a live probe, registry index, security attestation, or adoption claim. Follow each owning repository's exact installation instructions.",
+  "repositories": [
+    {
+      "id": "agent-beacon",
+      "name": "Agent Beacon",
+      "repository": "https://github.com/nymrel/agent-beacon",
+      "category": "Agents & Swarms",
+      "description": "Zero-dependency agent liveness sentinel, heartbeat monitor, and dead-man's switch watchdog mesh for AI coding fleets",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-08T17:04:12Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "builderwars",
+      "name": "BuilderWars",
+      "repository": "https://github.com/nymrel/builderwars",
+      "category": "Agents & Swarms",
+      "description": "Same model. Your harness. Re-run every match yourself. A contest between harnesses with one-command replay verification. No dependencies, MIT.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "Python",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-08T20:53:03Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "local-agent-forge",
+      "name": "Local Agent Forge",
+      "repository": "https://github.com/nymrel/local-agent-forge",
+      "category": "Agents & Swarms",
+      "description": "Zero-cloud local GPU orchestrator, dynamic 85% model router, and MCP server for AI coding agents with token dollar savings ledger",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-08T22:26:06Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "nymrel-agent",
+      "name": "Nymrel Agent",
+      "repository": "https://github.com/nymrel/nymrel-agent",
+      "category": "Agents & Swarms",
+      "description": "Explainable multi-model routing with deterministic receipts and no prompt custody.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T22:16:32Z",
+      "latestGitHubRelease": {
+        "status": "release_observed",
+        "tag": "v0.5.0",
+        "publishedAt": "2026-11-30T18:24:59Z"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "nymrel-crawler-mesh",
+      "name": "Nymrel Crawler Mesh",
+      "repository": "https://github.com/nymrel/nymrel-crawler-mesh",
+      "category": "Agents & Swarms",
+      "description": "Zero-telemetry, high-throughput web crawler and clean markdown extractor built specifically for AI agents and LLMs",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-06T03:04:56Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "nymrel-mcp-hub",
+      "name": "Nymrel MCP Hub",
+      "repository": "https://github.com/nymrel/nymrel-mcp-hub",
+      "category": "Agents & Swarms",
+      "description": "No GitHub repository description was present when this snapshot was captured.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "JavaScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T23:44:59Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "nymrel-plugin",
+      "name": "Nymrel Plugin",
+      "repository": "https://github.com/nymrel/nymrel-plugin",
+      "category": "Agents & Swarms",
+      "description": "Nymrel universal plugin for ChatGPT, Codex, Claude, and MCP hosts",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "HTML",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T22:24:55Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "nymrel-swarm-protocol",
+      "name": "Nymrel Swarm Protocol",
+      "repository": "https://github.com/nymrel/nymrel-swarm-protocol",
+      "category": "Agents & Swarms",
+      "description": "Universal Multi-Agent Swarm Protocol, Two-Seat Command Studio Contract, and File-Based Bus Engine for AI coding teams",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "Python",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T17:07:19Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "nymrel-swarm-studio",
+      "name": "Nymrel Swarm Studio",
+      "repository": "https://github.com/nymrel/nymrel-swarm-studio",
+      "category": "Agents & Swarms",
+      "description": "Visual Command Center and Action Surety Deck for Multi-Agent Coding Swarms (Google A2UI v0.8, Warm Paper UI, Merkle SHA-256 Logs)",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T17:08:04Z",
+      "latestGitHubRelease": {
+        "status": "release_observed",
+        "tag": "v1.0.0",
+        "publishedAt": "2026-10-11T21:20:19Z"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "presence",
+      "name": "Presence",
+      "repository": "https://github.com/nymrel/presence",
+      "category": "Agents & Swarms",
+      "description": "An agent hits a step that needs a human. Presence pauses it, buzzes a phone, and resumes once the person has acted. Carries context and attention, never an answer. Zero deps, MIT.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "JavaScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T17:35:02Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "agentic-ucp-scanner",
+      "name": "Agentic UCP Scanner",
+      "repository": "https://github.com/nymrel/agentic-ucp-scanner",
+      "category": "Commerce & Micropayments",
+      "description": "Zero-dependency CLI and audit engine for AI Agent Commerce Readiness, UCP, Schema.org JSON-LD, and llms.txt",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T20:46:41Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "headless-quote-layer",
+      "name": "Headless Quote Layer",
+      "repository": "https://github.com/nymrel/headless-quote-layer",
+      "category": "Commerce & Micropayments",
+      "description": "Zero-dependency embeddable visual quote calculator, dynamic range estimator, and lead capture widget with Warm Paper aesthetics",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-06T13:03:04Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "nymrel-marketproof",
+      "name": "Nymrel MarketProof",
+      "repository": "https://github.com/nymrel/nymrel-marketproof",
+      "category": "Commerce & Micropayments",
+      "description": "Nymrel MarketProof — source-bound CoinMarketCap evidence receipts for AI agents",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "Python",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-11-20T10:48:32Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "open-ucp",
+      "name": "Open UCP",
+      "repository": "https://github.com/nymrel/open-ucp",
+      "category": "Commerce & Micropayments",
+      "description": "Universal Commerce Protocol (UCP) and AI Agent Micropayments Middleware for Next.js, Express, Fastify, and FastAPI",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "Python",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T22:44:53Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "agent-action-surety",
+      "name": "Agent Action Surety",
+      "repository": "https://github.com/nymrel/agent-action-surety",
+      "category": "Security & Sandboxing",
+      "description": "Deny-by-default execution safety envelope and cryptographic SHA-256 Merkle ledger for AI coding swarms",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "Python",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-08T13:05:26Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "agent-proofchain",
+      "name": "Agent Proofchain",
+      "repository": "https://github.com/nymrel/agent-proofchain",
+      "category": "Security & Sandboxing",
+      "description": "Provider-neutral admission decisions and tamper-evident action receipts for AI agents.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "Python",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-08T09:14:26Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "agent-sandstorm",
+      "name": "Agent Sandstorm",
+      "repository": "https://github.com/nymrel/agent-sandstorm",
+      "category": "Security & Sandboxing",
+      "description": "Zero-Trust Agent Execution Sandbox with Copy-on-Write Snapshots, 1-Click Rollbacks, and Secret Exfiltration Proxy",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-06T16:52:14Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "nymrel-proof-ledger",
+      "name": "Nymrel Proof Ledger",
+      "repository": "https://github.com/nymrel/nymrel-proof-ledger",
+      "category": "Security & Sandboxing",
+      "description": "Zero-dependency cryptographic attestation and proof-of-execution protocol with RFC 6962 Merkle trees and SVG badges",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-03T00:45:16Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "permitmesh",
+      "name": "PermitMesh",
+      "repository": "https://github.com/nymrel/PermitMesh",
+      "category": "Security & Sandboxing",
+      "description": "A portable policy-decision profile for AI agents changing software.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "Python",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T21:24:32Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "a2ui-warm-paper",
+      "name": "A2UI Warm Paper",
+      "repository": "https://github.com/nymrel/a2ui-warm-paper",
+      "category": "UI & Machine Trust",
+      "description": "Google A2UI v0.8 declarative JSON component library rendered with Nymrel Warm Paper aesthetics",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T23:34:59Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "ai-visibility-scorecard",
+      "name": "AI Visibility Scorecard",
+      "repository": "https://github.com/nymrel/ai-visibility-scorecard",
+      "category": "UI & Machine Trust",
+      "description": "Grade how findable your site is to ChatGPT, Claude, and Perplexity, with the fixes ranked by impact. Runs in the browser.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "JavaScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T17:35:06Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "chatgpt-recommends",
+      "name": "ChatGPT Recommends",
+      "repository": "https://github.com/nymrel/chatgpt-recommends",
+      "category": "UI & Machine Trust",
+      "description": "Check whether ChatGPT recommends your business. Run three buyer-intent prompts, paste the answers, get a scored verdict.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "JavaScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T17:35:08Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "json-ld-generator",
+      "name": "JSON-LD Generator",
+      "repository": "https://github.com/nymrel/json-ld-generator",
+      "category": "UI & Machine Trust",
+      "description": "Generate schema.org JSON-LD for LocalBusiness, Product, FAQ and more, or check markup you already have. Runs in the browser.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "JavaScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T17:35:08Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "llms-txt-generator",
+      "name": "llms.txt Generator",
+      "repository": "https://github.com/nymrel/llms-txt-generator",
+      "category": "UI & Machine Trust",
+      "description": "Build a publish-ready llms.txt — a short map of your site that AI assistants can read in one pass. Runs in the browser.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "JavaScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T17:35:05Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "nymrel-machine-trust",
+      "name": "Nymrel Machine Trust",
+      "repository": "https://github.com/nymrel/nymrel-machine-trust",
+      "category": "UI & Machine Trust",
+      "description": "Dual-Audience Machine Trust and AI Search Engine for Schema.org JSON-LD, llms.txt, and zero DOM drift validation",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-03T00:45:45Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "nymrel-trust-scorecard",
+      "name": "Nymrel Trust Scorecard",
+      "repository": "https://github.com/nymrel/nymrel-trust-scorecard",
+      "category": "UI & Machine Trust",
+      "description": "Viral AI Readiness & Machine Trust Web Application (React 18 + Vite + TypeScript) in Nymrel Warm Paper design",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T18:35:15Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "awesome-phone-call-agents",
+      "name": "Awesome Phone Call Agents (fork)",
+      "repository": "https://github.com/nymrel/awesome-phone-call-agents",
+      "category": "Developer Tools",
+      "description": "Portable phone-call Agent Skills, apps, examples, adapters, and scheduler recipes for AI agents.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "Not reported",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-09-13T17:26:34Z",
+      "forkOf": "https://github.com/CALLE-AI/awesome-phone-call-agents",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "noop-flags",
+      "name": "Noop Flags",
+      "repository": "https://github.com/nymrel/noop-flags",
+      "category": "Developer Tools",
+      "description": "Find the CLI flags your program accepts and never reads. One file, no dependencies, MIT.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "Python",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-11-12T15:30:23Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "nymrel-ecosystem-portal",
+      "name": "Nymrel Ecosystem Portal",
+      "repository": "https://github.com/nymrel/nymrel-ecosystem-portal",
+      "category": "Developer Tools",
+      "description": "The official open-source showcase, documentation portal, and interactive hub for the Nymrel autonomous agent suite",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-08T22:25:36Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "qr-utm-generator",
+      "name": "QR + UTM Generator",
+      "repository": "https://github.com/nymrel/qr-utm-generator",
+      "category": "Developer Tools",
+      "description": "QR codes with UTM tracking built into the link, so you know which flyer brought them in. Runs in the browser.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "JavaScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T17:34:58Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "source-read",
+      "name": "Source Read",
+      "repository": "https://github.com/nymrel/source-read",
+      "category": "Developer Tools",
+      "description": "Explicit source-read outcomes without confusing unknown with success.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "Python",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-11-08T23:25:16Z",
+      "latestGitHubRelease": {
+        "status": "release_observed",
+        "tag": "v0.2.0",
+        "publishedAt": "2026-10-29T06:00:21Z"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    },
+    {
+      "id": "token-spend-dashboard",
+      "name": "Token Spend Dashboard",
+      "repository": "https://github.com/nymrel/token-spend-dashboard",
+      "category": "Developer Tools",
+      "description": "Paste an Anthropic or OpenAI usage export and get a spend dashboard by day and model. Nothing leaves your device.",
+      "descriptionAttribution": "repository_owner_supplied",
+      "language": "JavaScript",
+      "defaultBranch": "main",
+      "lastSourceUpdate": "2026-12-07T17:35:05Z",
+      "latestGitHubRelease": {
+        "status": "no_release_observed"
+      },
+      "assessment": {
+        "registry": "not_assessed",
+        "license": "not_assessed",
+        "validation": "not_assessed_by_portal",
+        "adoption": "not_assessed",
+        "revenue": "not_assessed"
+      }
+    }
+  ],
+  "buildPaths": [
+    {
+      "repositoryId": "source-read",
+      "title": "Keep unavailable sources visible",
+      "useWhen": "A CI or audit check must distinguish an empty result from a source it could not read.",
+      "contract": "Caller-supplied read outcomes → PASS, FAIL or UNKNOWN",
+      "availability": "Tagged source · Python 3.11+",
+      "guideUrl": "https://github.com/nymrel/source-read/blob/main/README.md",
+      "boundary": "Your application acquires the source and defines the policy. Source Read preserves the outcome."
+    },
+    {
+      "repositoryId": "nymrel-agent",
+      "title": "Route with metadata you control",
+      "useWhen": "An orchestrator or browser worker needs a deterministic selection before calling its own model SDK.",
+      "contract": "Model metadata + constraints → selected or blocked plan",
+      "availability": "GitHub release v0.5.0 · Node / Worker",
+      "guideUrl": "https://github.com/nymrel/nymrel-agent/blob/v0.5.0/docs/ROUTER_LIBRARY.md",
+      "boundary": "The v0.5.0 GitHub release includes @nymrel/agent/router. Verify the tarball against its manifest; npm registry and hosted deployment are separate. The full package installs its declared dependencies."
+    },
+    {
+      "repositoryId": "permitmesh",
+      "title": "Check a proposed software action",
+      "useWhen": "An agent host needs path, operation, approval and budget checks before dispatching a tool.",
+      "contract": "Permit + proposed action → allow / deny + reason codes",
+      "availability": "Source candidate · Python 3.11–3.14",
+      "guideUrl": "https://github.com/nymrel/PermitMesh/blob/main/README.md#thirty-second-demo",
+      "boundary": "Your authenticated host enforces the decision, owns nonce consumption and stops denied actions."
+    },
+    {
+      "repositoryId": "nymrel-proof-ledger",
+      "title": "Hand off a verifiable artifact",
+      "useWhen": "A build or automation producer needs to send artifact bytes with a receipt another process can verify offline.",
+      "contract": "Artifact + signer record → receipt → configured verifier",
+      "availability": "Source installation · Node / Python",
+      "guideUrl": "https://github.com/nymrel/nymrel-proof-ledger/blob/main/docs/QUICKSTART.md",
+      "boundary": "The verifier supplies a trusted key and checks the artifact. A receipt does not establish execution or signer authority."
+    }
+  ],
+  "examples": [
+    {
+      "id": "verified-local-workflow",
+      "kind": "pinned_source_example",
+      "sourceUrl": "https://github.com/nymrel/nymrel-ecosystem-portal/tree/49734873e1744701c1dfe4179fb099a02e141006/examples/verified-workflow",
+      "componentIds": [
+        "source-read",
+        "agent-proofchain",
+        "permitmesh"
+      ],
+      "boundary": "Synthetic callback; unsigned local ledger; no provider calls, production enforcement or operating-system containment."
+    }
+  ]
+}

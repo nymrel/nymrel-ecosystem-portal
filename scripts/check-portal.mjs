@@ -89,7 +89,7 @@ const trackedDist = execFileSync('git', ['ls-files', '-z', 'dist'], {
 assert(trackedDist.length === 0, 'Generated dist/ artifacts must not be tracked.');
 
 const distRoot = fromRoot('dist');
-const requiredFiles = ['index.html', '_headers', '_routes.json', 'llms.txt', 'robots.txt'];
+const requiredFiles = ['index.html', '_headers', '_routes.json', 'llms.txt', 'robots.txt', 'ecosystem-manifest.json'];
 await Promise.all(requiredFiles.map((relativePath) => access(path.join(distRoot, relativePath))));
 
 const builtFiles = await collectFiles(distRoot);
@@ -112,6 +112,8 @@ const builtIndex = await read('dist/index.html');
 assert(!builtIndex.includes('/src/main.tsx'), 'Built HTML still references source TypeScript.');
 assert(builtIndex.includes('/assets/'), 'Built HTML must reference fingerprinted application assets.');
 assert(await read('dist/_headers') === headers, 'The built response-header contract drifted from public/_headers.');
+assert(await read('dist/ecosystem-manifest.json') === await read('public/ecosystem-manifest.json'), 'The built ecosystem manifest drifted from its source.');
+assert(builtIndex.includes('href="/ecosystem-manifest.json"'), 'Built HTML must advertise the JSON discovery contract.');
 
 console.log(JSON.stringify({
   status: 'PORTAL_ARTIFACT_VALID',

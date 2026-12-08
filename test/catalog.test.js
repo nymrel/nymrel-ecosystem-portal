@@ -108,6 +108,34 @@ describe('evidence-bounded ecosystem catalog', () => {
     assert.ok(html.includes('Source catalog checked on ' + CATALOG_CHECKED_AT.slice(0, 10)));
   });
 
+  it('publishes one structured row per catalog record without widening its claims', () => {
+    const manifest = JSON.parse(readFileSync(new URL('../public/ecosystem-manifest.json', import.meta.url), 'utf8'));
+    assert.equal(manifest.schema, 'nymrel.ecosystem.catalog/v1');
+    assert.equal(manifest.sourceCheckedAt, CATALOG_CHECKED_AT);
+    assert.equal(manifest.counts.repositories, ECOSYSTEM_REPOSITORIES.length);
+    assert.equal(manifest.counts.latestGitHubReleases, ECOSYSTEM_METRICS.observedGitHubReleases);
+    assert.deepEqual(manifest.repositories.map((row) => row.id), ECOSYSTEM_REPOSITORIES.map((row) => row.id));
+    for (const [i, row] of manifest.repositories.entries()) {
+      const repository = ECOSYSTEM_REPOSITORIES[i];
+      assert.equal(row.repository, repository.githubUrl);
+      assert.equal(row.description, repository.sourceDescription);
+      assert.equal(row.descriptionAttribution, 'repository_owner_supplied');
+      assert.deepEqual(row.latestGitHubRelease, repository.release);
+      assert.deepEqual(row.assessment, {
+        registry: repository.registryStatus, license: repository.licenseStatus,
+        validation: repository.validationStatus, adoption: repository.adoptionStatus,
+        revenue: repository.revenueStatus,
+      });
+    }
+    assert.deepEqual(manifest.buildPaths.map((row) => row.repositoryId), buildPaths(ECOSYSTEM_REPOSITORIES).map((row) => row.repositoryId));
+    assert.deepEqual(manifest.examples[0].componentIds, ['source-read', 'agent-proofchain', 'permitmesh']);
+    assert.match(manifest.examples[0].sourceUrl, /\/tree\/[a-f0-9]{40}\/examples\/verified-workflow$/u);
+    const headers = readFileSync(new URL('../public/_headers', import.meta.url), 'utf8');
+    const routes = JSON.parse(readFileSync(new URL('../public/_routes.json', import.meta.url), 'utf8'));
+    assert.match(headers, /\/ecosystem-manifest\.json\n  Content-Type: application\/json; charset=utf-8/u);
+    assert.ok(routes.exclude.includes('/ecosystem-manifest.json'));
+  });
+
   it('uses unique canonical GitHub source identities', () => {
     const urls = ECOSYSTEM_REPOSITORIES.map((repository) => repository.githubUrl);
     const names = ECOSYSTEM_REPOSITORIES.map((repository) => repository.repoName);

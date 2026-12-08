@@ -76,7 +76,11 @@ npm run check runs Oxlint, TypeScript 7, Node tests, the Vite 8 production
 build, and the static release-boundary validator. The portal package is private,
 has no package-publication workflow, and treats dist as generated output.
 
-To regenerate both machine-readable catalog copies, HTML search metadata,
+The [versioned JSON manifest](public/ecosystem-manifest.json) is a data-only
+catalog for programmatic consumers; its [contract](docs/ECOSYSTEM_MANIFEST.md)
+explains field provenance, availability and compatibility boundaries.
+
+To regenerate both machine-readable catalog copies, the JSON manifest, HTML search metadata,
 and the exact JSON-LD CSP hash after an intentional source snapshot change:
 
 ~~~powershell
