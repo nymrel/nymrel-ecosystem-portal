@@ -59,6 +59,7 @@ Integration reports should include the runtime, exact source/artifact version, e
 - Uses published Source Read 0.2.0 for complete empty, findings and unavailable cases; later source candidates are labeled separately.
 - Browser forecast lab: https://nymrel.com/ecosystem#forecast-lab (synthetic inputs, real DraftADynasty validator in portal source; deployment is not established by this catalog).
 - Local developer kit: https://github.com/nymrel/nymrel-ecosystem-portal/tree/main/examples/draftadynasty-devkit
+- Verified local workflow: https://github.com/nymrel/nymrel-ecosystem-portal/tree/main/examples/verified-workflow (pinned source integration, synthetic callback, unsigned ledger; not production enforcement).
 - Contributor guide: https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/docs/CONTRIBUTOR_START.md
 - Upstream contribution evidence: https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/OPEN_SOURCE.md
 

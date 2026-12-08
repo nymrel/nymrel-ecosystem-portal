@@ -18,6 +18,12 @@ deployment, customer activation, external adoption, or revenue.
 
 ## Build on Nymrel
 
+Try the [verified local workflow](examples/verified-workflow/README.md) to see
+Source Read, Agent Proofchain and PermitMesh's host callback reference work
+together against synthetic inputs. It retains an inspectable local receipt
+ledger, tests fail-closed admission and replay, and verifies a saved checkpoint.
+It is not production enforcement or a signed external execution proof.
+
 The browser forecast lab runs the actual dependency-free DraftADynasty board
 validator with six synthetic scenarios, including incomplete captures, publication
 drift, kickoff, expiry and unavailability. Its input and output are inspectable;
