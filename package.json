@@ -30,7 +30,7 @@
     "check:artifact": "node scripts/check-portal.mjs",
     "lint": "oxlint --type-aware src test scripts/check-portal.mjs vite.config.ts --deny-warnings --report-unused-disable-directives",
     "sync-llms": "node --experimental-strip-types scripts/generate-llms.mjs",
-    "test": "node --test test/**/*.test.js",
+    "test": "node --test test/**/*.test.js && npm --prefix examples/draftadynasty-devkit test",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },
