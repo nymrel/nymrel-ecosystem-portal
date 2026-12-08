@@ -4,7 +4,7 @@
  * they are not independent capability, quality, adoption, or revenue proof.
  */
 
-export const CATALOG_CHECKED_AT = '2026-11-05 UTC' as const;
+export const CATALOG_CHECKED_AT = '2026-12-08 UTC' as const;
 
 export type Category =
   | 'All'
@@ -111,7 +111,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       "Zero-dependency agent liveness sentinel, heartbeat monitor, and dead-man's switch watchdog mesh for AI coding fleets",
     primaryLanguage: 'TypeScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-03T17:06:24Z',
+    lastSourceUpdate: '2026-12-08T17:04:12Z',
   }),
   repo({
     id: 'builderwars',
@@ -122,7 +122,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Same model. Your harness. Re-run every match yourself. A contest between harnesses with one-command replay verification. No dependencies, MIT.',
     primaryLanguage: 'Python',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T08:31:44Z',
+    lastSourceUpdate: '2026-12-08T20:53:03Z',
   }),
   repo({
     id: 'local-agent-forge',
@@ -133,7 +133,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Zero-cloud local GPU orchestrator, dynamic 85% model router, and MCP server for AI coding agents with token dollar savings ledger',
     primaryLanguage: 'TypeScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-03T08:54:50Z',
+    lastSourceUpdate: '2026-12-08T22:26:06Z',
   }),
   repo({
     id: 'nymrel-agent',
@@ -144,11 +144,11 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Explainable multi-model routing with deterministic receipts and no prompt custody.',
     primaryLanguage: 'TypeScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-10-14T05:16:05Z',
+    lastSourceUpdate: '2026-12-07T22:16:32Z',
     release: {
       status: 'release_observed',
-      tag: 'v0.4.0',
-      publishedAt: '2026-08-28T22:57:34Z',
+      tag: 'v0.5.0',
+      publishedAt: '2026-11-30T18:24:59Z',
     },
   }),
   repo({
@@ -160,7 +160,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Zero-telemetry, high-throughput web crawler and clean markdown extractor built specifically for AI agents and LLMs',
     primaryLanguage: 'TypeScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-01T22:19:33Z',
+    lastSourceUpdate: '2026-12-06T03:04:56Z',
   }),
   repo({
     id: 'nymrel-mcp-hub',
@@ -171,7 +171,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'No GitHub repository description was present when this snapshot was captured.',
     primaryLanguage: 'JavaScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T23:48:35Z',
+    lastSourceUpdate: '2026-12-07T23:44:59Z',
   }),
   repo({
     id: 'nymrel-plugin',
@@ -182,7 +182,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Nymrel universal plugin for ChatGPT, Codex, Claude, and MCP hosts',
     primaryLanguage: 'HTML',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T22:28:04Z',
+    lastSourceUpdate: '2026-12-07T22:24:55Z',
   }),
   repo({
     id: 'nymrel-swarm-protocol',
@@ -193,7 +193,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Universal Multi-Agent Swarm Protocol, Two-Seat Command Studio Contract, and File-Based Bus Engine for AI coding teams',
     primaryLanguage: 'Python',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T17:36:59Z',
+    lastSourceUpdate: '2026-12-07T17:07:19Z',
   }),
   repo({
     id: 'nymrel-swarm-studio',
@@ -204,7 +204,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Visual Command Center and Action Surety Deck for Multi-Agent Coding Swarms (Google A2UI v0.8, Warm Paper UI, Merkle SHA-256 Logs)',
     primaryLanguage: 'TypeScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T17:36:49Z',
+    lastSourceUpdate: '2026-12-07T17:08:04Z',
     release: {
       status: 'release_observed',
       tag: 'v1.0.0',
@@ -220,7 +220,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'An agent hits a step that needs a human. Presence pauses it, buzzes a phone, and resumes once the person has acted. Carries context and attention, never an answer. Zero deps, MIT.',
     primaryLanguage: 'JavaScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T17:38:53Z',
+    lastSourceUpdate: '2026-12-07T17:35:02Z',
   }),
   repo({
     id: 'agentic-ucp-scanner',
@@ -231,7 +231,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Zero-dependency CLI and audit engine for AI Agent Commerce Readiness, UCP, Schema.org JSON-LD, and llms.txt',
     primaryLanguage: 'TypeScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T20:49:16Z',
+    lastSourceUpdate: '2026-12-07T20:46:41Z',
   }),
   repo({
     id: 'headless-quote-layer',
@@ -242,7 +242,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Zero-dependency embeddable visual quote calculator, dynamic range estimator, and lead capture widget with Warm Paper aesthetics',
     primaryLanguage: 'TypeScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-01T13:10:21Z',
+    lastSourceUpdate: '2026-12-06T13:03:04Z',
   }),
   repo({
     id: 'nymrel-marketproof',
@@ -253,7 +253,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Nymrel MarketProof — source-bound CoinMarketCap evidence receipts for AI agents',
     primaryLanguage: 'Python',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-09-20T11:43:11Z',
+    lastSourceUpdate: '2026-11-20T10:48:32Z',
   }),
   repo({
     id: 'open-ucp',
@@ -264,7 +264,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Universal Commerce Protocol (UCP) and AI Agent Micropayments Middleware for Next.js, Express, Fastify, and FastAPI',
     primaryLanguage: 'Python',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T22:49:09Z',
+    lastSourceUpdate: '2026-12-07T22:44:53Z',
   }),
   repo({
     id: 'agent-action-surety',
@@ -275,7 +275,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Deny-by-default execution safety envelope and cryptographic SHA-256 Merkle ledger for AI coding swarms',
     primaryLanguage: 'Python',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-03T13:08:54Z',
+    lastSourceUpdate: '2026-12-08T13:05:26Z',
   }),
   repo({
     id: 'agent-proofchain',
@@ -286,7 +286,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Provider-neutral admission decisions and tamper-evident action receipts for AI agents.',
     primaryLanguage: 'Python',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-03T09:16:02Z',
+    lastSourceUpdate: '2026-12-08T09:14:26Z',
   }),
   repo({
     id: 'agent-sandstorm',
@@ -297,7 +297,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Zero-Trust Agent Execution Sandbox with Copy-on-Write Snapshots, 1-Click Rollbacks, and Secret Exfiltration Proxy',
     primaryLanguage: 'TypeScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-01T22:36:42Z',
+    lastSourceUpdate: '2026-12-06T16:52:14Z',
   }),
   repo({
     id: 'nymrel-proof-ledger',
@@ -308,7 +308,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Zero-dependency cryptographic attestation and proof-of-execution protocol with RFC 6962 Merkle trees and SVG badges',
     primaryLanguage: 'TypeScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-04T21:50:27Z',
+    lastSourceUpdate: '2026-12-03T00:45:16Z',
   }),
   repo({
     id: 'permitmesh',
@@ -319,7 +319,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'A portable policy-decision profile for AI agents changing software.',
     primaryLanguage: 'Python',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T21:28:17Z',
+    lastSourceUpdate: '2026-12-07T21:24:32Z',
   }),
   repo({
     id: 'a2ui-warm-paper',
@@ -330,7 +330,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Google A2UI v0.8 declarative JSON component library rendered with Nymrel Warm Paper aesthetics',
     primaryLanguage: 'TypeScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T23:40:12Z',
+    lastSourceUpdate: '2026-12-07T23:34:59Z',
   }),
   repo({
     id: 'ai-visibility-scorecard',
@@ -341,7 +341,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Grade how findable your site is to ChatGPT, Claude, and Perplexity, with the fixes ranked by impact. Runs in the browser.',
     primaryLanguage: 'JavaScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T17:38:50Z',
+    lastSourceUpdate: '2026-12-07T17:35:06Z',
   }),
   repo({
     id: 'chatgpt-recommends',
@@ -352,7 +352,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Check whether ChatGPT recommends your business. Run three buyer-intent prompts, paste the answers, get a scored verdict.',
     primaryLanguage: 'JavaScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T17:39:04Z',
+    lastSourceUpdate: '2026-12-07T17:35:08Z',
   }),
   repo({
     id: 'json-ld-generator',
@@ -363,7 +363,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Generate schema.org JSON-LD for LocalBusiness, Product, FAQ and more, or check markup you already have. Runs in the browser.',
     primaryLanguage: 'JavaScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T17:38:09Z',
+    lastSourceUpdate: '2026-12-07T17:35:08Z',
   }),
   repo({
     id: 'llms-txt-generator',
@@ -374,7 +374,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Build a publish-ready llms.txt — a short map of your site that AI assistants can read in one pass. Runs in the browser.',
     primaryLanguage: 'JavaScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T17:38:17Z',
+    lastSourceUpdate: '2026-12-07T17:35:05Z',
   }),
   repo({
     id: 'nymrel-machine-trust',
@@ -385,7 +385,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Dual-Audience Machine Trust and AI Search Engine for Schema.org JSON-LD, llms.txt, and zero DOM drift validation',
     primaryLanguage: 'TypeScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-04T17:17:32Z',
+    lastSourceUpdate: '2026-12-03T00:45:45Z',
   }),
   repo({
     id: 'nymrel-trust-scorecard',
@@ -396,7 +396,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Viral AI Readiness & Machine Trust Web Application (React 18 + Vite + TypeScript) in Nymrel Warm Paper design',
     primaryLanguage: 'TypeScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T18:08:43Z',
+    lastSourceUpdate: '2026-12-07T18:35:15Z',
   }),
   repo({
     id: 'awesome-phone-call-agents',
@@ -419,7 +419,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Find the CLI flags your program accepts and never reads. One file, no dependencies, MIT.',
     primaryLanguage: 'Python',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T23:17:11Z',
+    lastSourceUpdate: '2026-11-12T15:30:23Z',
   }),
   repo({
     id: 'nymrel-ecosystem-portal',
@@ -430,7 +430,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'The official open-source showcase, documentation portal, and interactive hub for the Nymrel autonomous agent suite',
     primaryLanguage: 'TypeScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T18:08:16Z',
+    lastSourceUpdate: '2026-12-08T22:25:36Z',
   }),
   repo({
     id: 'qr-utm-generator',
@@ -441,7 +441,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'QR codes with UTM tracking built into the link, so you know which flyer brought them in. Runs in the browser.',
     primaryLanguage: 'JavaScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T17:38:37Z',
+    lastSourceUpdate: '2026-12-07T17:34:58Z',
   }),
   repo({
     id: 'source-read',
@@ -452,7 +452,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Explicit source-read outcomes without confusing unknown with success.',
     primaryLanguage: 'Python',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-10-29T05:59:54Z',
+    lastSourceUpdate: '2026-11-08T23:25:16Z',
     release: {
       status: 'release_observed',
       tag: 'v0.2.0',
@@ -468,7 +468,7 @@ export const ECOSYSTEM_REPOSITORIES: readonly EcosystemRepo[] = [
       'Paste an Anthropic or OpenAI usage export and get a spend dashboard by day and model. Nothing leaves your device.',
     primaryLanguage: 'JavaScript',
     defaultBranch: 'main',
-    lastSourceUpdate: '2026-11-02T17:38:59Z',
+    lastSourceUpdate: '2026-12-07T17:35:05Z',
   }),
 ];
 

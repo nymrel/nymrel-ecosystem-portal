@@ -9,6 +9,10 @@ Thank you for your interest in contributing to the Nymrel open-source ecosystem.
 3. **Dual-Audience Requirement**: Web applications must support human UX and machine discoverability (`Schema.org`, `/llms.txt`, `JSON-LD`).
 4. **Fail-Closed Validation**: All pull requests must pass the complete `npm run check` contract without ignored failures or lockfile fallbacks.
 
+For a small, independently verifiable contribution to a different Nymrel project,
+start with the [contributor paths](docs/CONTRIBUTOR_START.md). Follow that
+repository's own contribution and security guidance.
+
 ## Development Workflow
 
 1. Fork and clone the repository.

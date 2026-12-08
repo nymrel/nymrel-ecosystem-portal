@@ -2,7 +2,7 @@
 
 The Nymrel Ecosystem Portal is an evidence-bounded static catalog for the public
 repositories visible in the nymrel GitHub organization. The current source
-snapshot contains 32 repositories checked on 2026-11-05 UTC, including the public
+snapshot contains 32 repositories checked on 2026-12-08 UTC, including the public
 `awesome-phone-call-agents` fork of [CALLE-AI/awesome-phone-call-agents](https://github.com/CALLE-AI/awesome-phone-call-agents).
 The captured public GitHub metadata and latest
 release responses are recorded in [docs/catalog-snapshot.json](docs/catalog-snapshot.json).
@@ -17,6 +17,8 @@ A public repository is not, by itself, proof of a published package, live
 deployment, customer activation, external adoption, or revenue.
 
 ## Build on Nymrel
+
+New here? [Choose a project and make a first contribution](docs/CONTRIBUTOR_START.md).
 
 The [DraftADynasty developer kit](examples/draftadynasty-devkit/README.md) shows how to check a weekly forecast before kickoff and link an NFL referee assignment to its profile and game. The tests and referee example run offline with synthetic data.
 
@@ -41,8 +43,8 @@ published November 30, 2026. Its versioned package, source archive and manifest
 are available as GitHub assets. Follow the tagged router guide and verify the
 download against the manifest before installing; the older 0.4.x downloads
 do not include this entry. npm registry publication and hosted deployment
-remain separate, unverified states here. The November 5 catalog remains a
-historical snapshot, while curated build paths record newer verified releases.
+remain separate, unverified states here. The December 8 catalog records the
+latest GitHub release response for each of the 32 public repositories.
 The other paths retain their owning repository's source installation and
 release boundaries. No registry installation is inferred from a package name. `src/data/build-paths.ts` reuses canonical catalog identities and
 feeds both the visible entry and generated machine catalog. Recheck its curated
