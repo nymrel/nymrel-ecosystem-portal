@@ -13,6 +13,16 @@ export const BuildPaths = () => (
         Start with one component at a boundary in your existing stack. Each has its
         own contract and setup guide; you can use it independently of the others.
       </p>
+      <p className="build-feedback">
+        <a className="nym-btn-primary" href="https://github.com/nymrel/nymrel-ecosystem-portal/tree/main/examples/verified-workflow">
+          Run the local verification workflow <ArrowUpRight size={14} aria-hidden="true" />
+        </a>
+      </p>
+      <p className="build-intro">
+        Three real components, one synthetic local callback, inspectable allow/deny
+        outcomes and a retained receipt ledger. No provider account is required.
+        This source example does not establish production enforcement.
+      </p>
       <div className="build-grid">
         {BUILD_PATHS.map((path) => (
           <article key={path.repositoryId} className="build-card">
