@@ -18,6 +18,13 @@ deployment, customer activation, external adoption, or revenue.
 
 ## Build on Nymrel
 
+The browser forecast lab runs the actual dependency-free DraftADynasty board
+validator with six synthetic scenarios, including incomplete captures, publication
+drift, kickoff, expiry and unavailability. Its input and output are inspectable;
+there are no live provider calls, API keys, or network requests in the lab.
+Run `npm run dev` and open the Forecast Lab section; the same validator can be
+used from the developer kit directly. This source change is not deployment proof.
+
 New here? [Choose a project and make a first contribution](docs/CONTRIBUTOR_START.md).
 
 The [DraftADynasty developer kit](examples/draftadynasty-devkit/README.md) shows how to check a weekly forecast before kickoff and link an NFL referee assignment to its profile and game. The tests and referee example run offline with synthetic data.
@@ -63,8 +70,8 @@ npm run check runs Oxlint, TypeScript 7, Node tests, the Vite 8 production
 build, and the static release-boundary validator. The portal package is private,
 has no package-publication workflow, and treats dist as generated output.
 
-To regenerate both machine-readable catalog copies after an intentional source
-snapshot change:
+To regenerate both machine-readable catalog copies, HTML search metadata,
+and the exact JSON-LD CSP hash after an intentional source snapshot change:
 
 ~~~powershell
 npm run sync-llms

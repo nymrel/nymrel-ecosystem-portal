@@ -57,6 +57,10 @@ Integration reports should include the runtime, exact source/artifact version, e
 - A failed read is not an empty result: https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/docs/EMPTY_IS_NOT_UNAVAILABLE.md
 - Runnable consumer: https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/examples/source-check.py
 - Uses published Source Read 0.2.0 for complete empty, findings and unavailable cases; later source candidates are labeled separately.
+- Browser forecast lab: https://nymrel.com/ecosystem#forecast-lab (synthetic inputs, real DraftADynasty validator in portal source; deployment is not established by this catalog).
+- Local developer kit: https://github.com/nymrel/nymrel-ecosystem-portal/tree/main/examples/draftadynasty-devkit
+- Contributor guide: https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/docs/CONTRIBUTOR_START.md
+- Upstream contribution evidence: https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/OPEN_SOURCE.md
 
 ### Agents & Swarms
 
