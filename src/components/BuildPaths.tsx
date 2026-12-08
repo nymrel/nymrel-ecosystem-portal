@@ -7,8 +7,8 @@ const BUILD_PATHS = buildPaths(ECOSYSTEM_REPOSITORIES);
 export const BuildPaths = () => (
   <section id="build-on-nymrel" className="build-section" aria-labelledby="build-heading">
     <div className="nym-container">
-      <p className="section-kicker">For developers</p>
-      <h2 id="build-heading">Build on Nymrel</h2>
+      <p className="section-kicker">Start with a problem</p>
+      <h2 id="build-heading">Find your workflow</h2>
       <p className="build-intro">
         Start with one component at a boundary in your existing stack. Each has its
         own contract and setup guide; you can use it independently of the others.
@@ -33,10 +33,15 @@ export const BuildPaths = () => (
         ))}
       </div>
       <p className="build-feedback">
-        Trying a component? Share your runtime, exact source or artifact version,
-        expected behavior and the result in that repository’s issue tracker.
-        Remove credentials and private data. Reproducible integration reports help
-        us improve compatibility; the portal does not measure outside adoption.
+        <a href="https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/docs/CONTRIBUTOR_START.md">Contributor start guide</a>
+        {' · '}
+        <a href="https://github.com/nymrel/agent-proofchain/contribute">First contributions to Agent Proofchain</a>
+        {' · '}
+        <a href="https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/docs/AUTOMATION_HANDOFFS.md">More runnable local examples</a>
+      </p>
+      <p className="build-feedback">
+        Share reproducible integration feedback with the owning project: runtime, exact
+        version, expected and observed results. Remove credentials and private data.
       </p>
     </div>
   </section>

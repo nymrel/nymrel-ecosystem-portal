@@ -3,6 +3,7 @@ import { ArrowDown, Check, Copy, Cpu, Shield, Sparkles, Terminal } from 'lucide-
 import { ECOSYSTEM_METRICS } from '../data/ecosystem';
 
 interface HeroSectionProps {
+  onTryClick: () => void;
   onBuildClick: () => void;
   onExploreClick: () => void;
   onEvidenceClick: () => void;
@@ -12,6 +13,7 @@ interface HeroSectionProps {
 type CopyState = 'idle' | 'copied' | 'unavailable';
 
 export const HeroSection = ({
+  onTryClick,
   onBuildClick,
   onExploreClick,
   onEvidenceClick,
@@ -52,22 +54,24 @@ export const HeroSection = ({
         </div>
 
         <p className="hero-overline">Nymrel open-source ecosystem</p>
-        <h1 id="hero-heading">A clear map of what we have made public.</h1>
+        <h1 id="hero-heading">Build with software you can verify.</h1>
         <p className="hero-lede">
-          Browse {ECOSYSTEM_METRICS.totalRepos} public Nymrel repositories across agent
-          systems, commerce, security, machine trust, and developer tooling. This portal
-          reports captured source metadata and observed GitHub release state without
-          treating a repository description as independent proof.
+          Find a component for your workflow, run a real local example, and inspect
+          the evidence before integrating. Explore {ECOSYSTEM_METRICS.totalRepos} public
+          repositories across agent infrastructure, commerce, security and developer tools.
         </p>
 
         <div className="hero-actions">
-          <button className="nym-btn-primary hero-action" type="button" onClick={onExploreClick}>
-            Explore the projects
+          <button className="nym-btn-primary hero-action" type="button" onClick={onBuildClick}>
+            Find my workflow
             <ArrowDown size={16} aria-hidden="true" />
           </button>
-          <button className="nym-btn-secondary hero-action" type="button" onClick={onBuildClick}>
-            Developer guides
+          <button className="nym-btn-secondary hero-action" type="button" onClick={onTryClick}>
+            Try a working example
             <ArrowDown size={16} aria-hidden="true" />
+          </button>
+          <button className="nym-btn-secondary hero-action" type="button" onClick={onExploreClick}>
+            All projects
           </button>
           <a className="nym-btn-secondary hero-action" href="/llms.txt">
             Agent catalog
@@ -83,9 +87,9 @@ export const HeroSection = ({
         </div>
 
         <p className="boundary-note">
-          Just exploring? Browse project descriptions without installing anything.
-          Developers can follow the integration guides. Agents can read the structured
-          catalog and each repository’s own input, output and setup contracts.
+          No account or API key is needed for the browser example. Release, registry
+          and deployment evidence remain separate; project descriptions are not independent
+          validation.
         </p>
 
         <div className="checkout-strip" aria-label="Portal source checkout command">

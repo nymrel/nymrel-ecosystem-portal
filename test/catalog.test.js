@@ -96,6 +96,18 @@ describe('evidence-bounded ecosystem catalog', () => {
     assert.equal(path.repository.registryStatus, 'not_assessed');
   });
 
+  it('keeps search metadata and structured data aligned with the captured inventory', () => {
+    const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+    const structured = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/u);
+    assert.ok(structured);
+    const page = JSON.parse(structured[1])['@graph'].find((entry) => entry['@type'] === 'CollectionPage');
+    assert.ok(page);
+    assert.equal(page.dateModified, CATALOG_CHECKED_AT.slice(0, 10));
+    assert.equal(page.mainEntity.numberOfItems, ECOSYSTEM_METRICS.totalRepos);
+    assert.ok(html.includes('Explore ' + ECOSYSTEM_METRICS.totalRepos + ' public Nymrel repositories'));
+    assert.ok(html.includes('Source catalog checked on ' + CATALOG_CHECKED_AT.slice(0, 10)));
+  });
+
   it('uses unique canonical GitHub source identities', () => {
     const urls = ECOSYSTEM_REPOSITORIES.map((repository) => repository.githubUrl);
     const names = ECOSYSTEM_REPOSITORIES.map((repository) => repository.repoName);

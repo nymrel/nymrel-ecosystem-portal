@@ -57,6 +57,14 @@ export const DualAudienceFooter = () => (
             <GitBranch size={15} aria-hidden="true" />
             GitHub organization
           </a>
+          <a href="https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/docs/CONTRIBUTOR_START.md">
+            <GitBranch size={15} aria-hidden="true" />
+            Start contributing
+          </a>
+          <a href="https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/OPEN_SOURCE.md">
+            <FileText size={15} aria-hidden="true" />
+            Upstream contributions
+          </a>
           <a href="mailto:contact@nymrel.com">
             <Mail size={15} aria-hidden="true" />
             contact@nymrel.com

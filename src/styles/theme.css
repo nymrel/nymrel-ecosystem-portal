@@ -1416,3 +1416,41 @@ select {
     --nym-text-muted: #414c46;
   }
 }
+
+/* Local runnable lab; use the same responsive workbench and theme tokens. */
+.forecast-lab {
+  padding: 64px 0;
+}
+.forecast-lab h2 {
+  font-size: clamp(30px, 4vw, 42px);
+}
+.lab-result {
+  min-height: 104px;
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid var(--nym-border-default);
+  border-radius: var(--nym-radius-md);
+  background: var(--nym-bg-surface);
+  overflow-wrap: anywhere;
+}
+.lab-result strong {
+  display: block;
+  color: var(--nym-cedar);
+}
+.lab-result p {
+  margin-top: 6px;
+  color: var(--nym-text-secondary);
+  font-size: 14px;
+}
+.lab-input {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+.lab-input summary {
+  min-height: 44px;
+  padding: 13px 18px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.lab-input summary:focus-visible, .forecast-lab pre:focus-visible {
+  outline-offset: -4px;
+}

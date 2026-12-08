@@ -1,6 +1,6 @@
 /*
   Cache-Control: public, max-age=0, must-revalidate
-  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-6dle0MyXXq8hGHHL7QUPedInhuyj0qh6kwsVQt+eFCs='; style-src 'self'; font-src 'self' data:; img-src 'self' data: https://nymrel.com; connect-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'; manifest-src 'self'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-BdbFvmF6ESXjgC5ofvyGeVKhbh4ZNwVR1/ka3DF8Y5A='; style-src 'self'; font-src 'self' data:; img-src 'self' data: https://nymrel.com; connect-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'; manifest-src 'self'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Resource-Policy: same-origin
   Origin-Agent-Cluster: ?1

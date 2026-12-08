@@ -3,6 +3,7 @@
  * Requires the repository-pinned Node and npm toolchain.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildPaths } from '../src/data/build-paths.ts';
@@ -51,6 +52,10 @@ lines.push('', '## Developer walkthrough',
   '- A failed read is not an empty result: https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/docs/EMPTY_IS_NOT_UNAVAILABLE.md',
   '- Runnable consumer: https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/examples/source-check.py',
   '- Uses published Source Read 0.2.0 for complete empty, findings and unavailable cases; later source candidates are labeled separately.',
+  '- Browser forecast lab: https://nymrel.com/ecosystem#forecast-lab (synthetic inputs, real DraftADynasty validator in portal source; deployment is not established by this catalog).',
+  '- Local developer kit: https://github.com/nymrel/nymrel-ecosystem-portal/tree/main/examples/draftadynasty-devkit',
+  '- Contributor guide: https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/docs/CONTRIBUTOR_START.md',
+  '- Upstream contribution evidence: https://github.com/nymrel/nymrel-ecosystem-portal/blob/main/OPEN_SOURCE.md',
 );
 let index = 0;
 
@@ -106,3 +111,37 @@ if (process.argv.includes('--check')) {
 console.log(
   'llms.txt ' + (process.argv.includes('--check') ? 'verified' : 'regenerated') + ': ' + index + ' repositories across ' + categories.length + ' categories.',
 );
+
+// Keep source-visible search metadata and the inline JSON-LD CSP hash in sync.
+// Use exact scoped patterns and fail on missing/ambiguous fields.
+const htmlPath = join(rootDirectory, 'index.html');
+const headersPath = join(rootDirectory, 'public', '_headers');
+const replaceOne = (source, pattern, replacement) => {
+  if ([...source.matchAll(pattern)].length !== 1) {
+    throw new Error('Missing or ambiguous catalog metadata field: ' + pattern.source);
+  }
+  return source.replace(pattern, replacement);
+};
+const count = ECOSYSTEM_METRICS.totalRepos;
+const date = ECOSYSTEM_METRICS.sourceCheckedAt.slice(0, 10);
+const originalHtml = readFileSync(htmlPath, 'utf8');
+let html = replaceOne(originalHtml, /(<meta\s+name="description"\s+content=")[^"]*(")/gu,
+  (_, prefix, suffix) => prefix + 'Explore ' + count + ' public Nymrel repositories, developer guides, and runnable examples. Source catalog checked on ' + date + '.' + suffix);
+html = replaceOne(html, /(<meta\s+name="twitter:description"\s+content=")[^"]*(")/gu,
+  (_, prefix, suffix) => prefix + count + ' public Nymrel repositories with source attribution and runnable examples.' + suffix);
+html = replaceOne(html, /("dateModified": ")[^"]*(")/gu, (_, prefix, suffix) => prefix + date + suffix);
+html = replaceOne(html, /("numberOfItems": )\d+/gu, (_, prefix) => prefix + count);
+const structured = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/u);
+if (!structured) throw new Error('Missing catalog JSON-LD');
+const digest = createHash('sha256').update(structured[1]).digest('base64');
+const originalHeaders = readFileSync(headersPath, 'utf8');
+const headers = replaceOne(originalHeaders, /script-src 'self' 'sha256-[A-Za-z0-9+/=]+'/gu,
+  "script-src 'self' 'sha256-" + digest + "'");
+if (process.argv.includes('--check')) {
+  if (html !== originalHtml || headers !== originalHeaders) {
+    throw new Error('Catalog HTML metadata or CSP is stale; run npm run sync-llms.');
+  }
+} else {
+  writeFileSync(htmlPath, html);
+  writeFileSync(headersPath, headers);
+}
