@@ -16,9 +16,9 @@ const paths = [
     title: 'Route with metadata you control',
     useWhen: 'An orchestrator or browser worker needs a deterministic selection before calling its own model SDK.',
     contract: 'Model metadata + constraints → selected or blocked plan',
-    availability: 'Unreleased router entry · Node / Worker',
-    guidePath: '/blob/main/docs/ROUTER_LIBRARY.md',
-    boundary: 'The @nymrel/agent/router source entry is unreleased. Existing v0.4.1 downloads lack it; the full package still installs its declared dependencies.',
+    availability: 'GitHub release v0.5.0 · Node / Worker',
+    guidePath: '/blob/v0.5.0/docs/ROUTER_LIBRARY.md',
+    boundary: 'The v0.5.0 GitHub release includes @nymrel/agent/router. Verify the tarball against its manifest; npm registry and hosted deployment are separate. The full package installs its declared dependencies.',
   },
   {
     repositoryId: 'permitmesh',

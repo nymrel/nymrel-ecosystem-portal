@@ -3,6 +3,7 @@ import { describe, it } from 'node:test';
 import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { buildPaths } from '../src/data/build-paths.ts';
 import {
   CATEGORIES,
   CATALOG_CHECKED_AT,
@@ -82,6 +83,17 @@ describe('evidence-bounded ecosystem catalog', () => {
       fileURLToPath(new URL('../scripts/generate-llms.mjs', import.meta.url)), '--check',
     ], { encoding: 'utf8' });
     assert.match(output, /llms.txt verified: 32 repositories/);
+  });
+
+  it('points the Agent router build path at the published v0.5.0 guide without upgrading historical catalog evidence', () => {
+    const path = buildPaths(ECOSYSTEM_REPOSITORIES).find((entry) => entry.repository.id === 'nymrel-agent');
+    assert.ok(path);
+    assert.match(path.availability, /GitHub release v0\.5\.0/u);
+    assert.equal(path.guideUrl, 'https://github.com/nymrel/nymrel-agent/blob/v0.5.0/docs/ROUTER_LIBRARY.md');
+    assert.match(path.boundary, /Verify the tarball against its manifest/u);
+    assert.match(path.boundary, /npm registry and hosted deployment are separate/u);
+    assert.equal(path.repository.release.tag, 'v0.4.0');
+    assert.equal(path.repository.registryStatus, 'not_assessed');
   });
 
   it('uses unique canonical GitHub source identities', () => {
