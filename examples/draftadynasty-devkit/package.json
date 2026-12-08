@@ -1,0 +1,15 @@
+{
+  "name": "draftadynasty-devkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "NFL week resolution, forecast freshness checks, and referee assignment links for DraftADynasty integrations.",
+  "engines": { "node": ">=22" },
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/referee-board.js",
+    "example:forecast": "node examples/forecast.js"
+  }
+}

@@ -18,6 +18,8 @@ deployment, customer activation, external adoption, or revenue.
 
 ## Build on Nymrel
 
+The [DraftADynasty developer kit](examples/draftadynasty-devkit/README.md) shows how to check a weekly forecast before kickoff and link an NFL referee assignment to its profile and game. The tests and referee example run offline with synthetic data.
+
 Start with [A failed read is not an empty result](docs/EMPTY_IS_NOT_UNAVAILABLE.md):
 an installed Source Read walkthrough that distinguishes a complete empty
 inventory, findings and an unavailable source. It uses the published 0.2.0 API,
