@@ -59,6 +59,27 @@ Use `asOf` as a Date or a timestamp in milliseconds. Recheck cached pages as tim
 
 Supply `expectedPayloadSha256` when you have an independently trusted source receipt. It compares the source artifact identifier on the response with your expected identifier. A page is a filtered representation of the board, so rehashing its JSON would hash different bytes. Without an independent digest, the check verifies the identifier's format and relies on the serving origin.
 
+## Validate a complete upcoming board
+
+Use `inspectForecastBoard(pages, options)` when combining multiple pages. Supply all unfiltered upcoming pages in order, starting at page 1, with the same scoring and page limit (1–100). Read only from the canonical public API; do not assume URLs returned by arbitrary sources are trustworthy. Apply a bounded request/page budget and discard incomplete captures.
+
+```js
+import { inspectForecastBoard, resolveNflPeriod } from "./src/index.js";
+
+// pages is the array of JSON responses from one bounded retrieval attempt.
+const asOf = Date.now(); // evaluate after all pages have arrived
+const board = inspectForecastBoard(pages, {
+  scoring: "ppr",
+  period: resolveNflPeriod(asOf),
+  asOf,
+});
+if (board.decisionEligible) {
+  console.log(board.total, board.snapshotId, board.receipt);
+}
+```
+
+The validator checks the declared total, page order, unfiltered query, individual source receipt, publication snapshot ID and unique player IDs. Every row is evaluated at the same final clock; a kickoff or expiry that occurs during retrieval makes the collected board unavailable. No partial rows are returned on failure. A changed publication must be retrieved afresh, rather than mixed with previously captured pages. The validator checks the server's declared publication identity, not the completeness or accuracy of all NFL players or independent authenticity of the source. A trusted expected payload digest may be passed through as with the single-page validator.
+
 ## Link a referee bulletin
 
 `linkRefereeAssignments(schedule, bulletin, profiles)` takes an independently identified schedule, a dated bulletin for the same season, phase and week, and existing referee profile identities. It returns one row per scheduled game. Supply normalized club codes in the same vocabulary in both inputs.
