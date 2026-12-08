@@ -1425,6 +1425,7 @@ select {
   font-size: clamp(30px, 4vw, 42px);
 }
 .lab-result {
+  display: block;
   min-height: 104px;
   margin-top: 20px;
   padding: 16px;
@@ -1437,7 +1438,8 @@ select {
   display: block;
   color: var(--nym-cedar);
 }
-.lab-result p {
+.lab-result span {
+  display: block;
   margin-top: 6px;
   color: var(--nym-text-secondary);
   font-size: 14px;
@@ -1451,6 +1453,19 @@ select {
   cursor: pointer;
   font-size: 13px;
 }
-.lab-input summary:focus-visible, .forecast-lab pre:focus-visible {
+.lab-input summary:focus-visible, .lab-json:focus-visible {
   outline-offset: -4px;
+}
+
+.lab-json {
+  display: block;
+  width: 100%;
+  min-height: 250px;
+  margin: 0;
+  border: 0;
+  background: var(--nym-bg-code);
+  padding: 20px;
+  color: #e9efe9;
+  font: 12px/1.65 var(--nym-font-mono);
+  resize: vertical;
 }

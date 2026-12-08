@@ -28,12 +28,12 @@ export const ForecastLab = () => {
               ))}
             </select>
             <p>{scenario?.explanation}</p>
-            <div className="lab-result" role="status" aria-live="polite" aria-atomic="true">
+            <output className="lab-result" htmlFor="forecast-scenario" aria-live="polite" aria-atomic="true">
               <strong>{status}</strong>
-              <p>{result.decisionEligible
+              <span>{result.decisionEligible
                 ? String(result.total) + ' synthetic rows accepted at the fixed evaluation time.'
-                : result.reason + ' — no partial rows returned.'}</p>
-            </div>
+                : result.reason + ' — no partial rows returned.'}</span>
+            </output>
             <p>Acceptance means this fixture meets the library's declared contract. It is not proof of source authenticity, live forecast accuracy or production performance.</p>
             <div className="build-links">
               <a className="nym-btn-secondary" href="https://github.com/nymrel/nymrel-ecosystem-portal/tree/main/examples/draftadynasty-devkit">
@@ -46,10 +46,10 @@ export const ForecastLab = () => {
           </div>
           <div className="json-panel">
             <div className="json-panel-header"><span>Actual validator output · synthetic input</span></div>
-            <pre tabIndex={0} aria-label="Validator JSON output"><code>{JSON.stringify(result, null, 2)}</code></pre>
+            <textarea className="lab-json" aria-label="Validator JSON output" readOnly rows={12} value={JSON.stringify(result, null, 2)} />
             <details className="lab-input">
               <summary>Inspect complete synthetic input</summary>
-              <pre tabIndex={0} aria-label="Synthetic validator JSON input"><code>{JSON.stringify(input, null, 2)}</code></pre>
+              <textarea className="lab-json" aria-label="Synthetic validator JSON input" readOnly rows={12} value={JSON.stringify(input, null, 2)} />
             </details>
           </div>
         </div>
